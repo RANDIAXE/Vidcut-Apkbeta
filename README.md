@@ -1,1 +1,1 @@
-hi
+This application only has one language, Indonesian language, this application still has many bugs with the same features that are not working, and if there are bugs you can contact me in email xtreme.xtc48@gmail.com 
